@@ -1,3 +1,13 @@
+.. important::
+
+   This repository is a `nanolized <https://nanolize.github.io/nanolize-project-page/>`_ rewrite of `more-itertools/more-itertools <https://github.com/more-itertools/more-itertools/tree/ceafee8ce96f4bc1eb74c528bc247c91d648a0bb>`_ (``ceafee8c``).
+
+   **−59.2% rewritten tokens** (``75,445 → 30,815``) · **6 / 6 capabilities kept** (``scope=all``) · **10 / 10 frozen behavior checks pass** · **3 / 3 installation checks pass**
+
+   👉 Read `README_NANO.md <README_NANO.md>`_ for full nanolization metrics, verification evidence, differences from upstream, and known gaps. The original upstream README is preserved below.
+
+----
+
 ==============
 More Itertools
 ==============
