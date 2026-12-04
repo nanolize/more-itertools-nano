@@ -1,14 +1,14 @@
 # more-itertools-nano
 
-[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/)
+[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/)
 [![Upstream](https://img.shields.io/badge/upstream-more--itertools%2Fmore--itertools%40ceafee8c-050607?style=flat&labelColor=16181B)](https://github.com/more-itertools/more-itertools/tree/ceafee8ce96f4bc1eb74c528bc247c91d648a0bb)
 [![Rewritten Tokens](https://img.shields.io/badge/rewritten_tokens-%E2%88%9259.2%25-76B900?style=flat&labelColor=050607)](#2-size--scope-breakdown)
 [![Behavior Checks](https://img.shields.io/badge/behavior_checks-10%2F10_pass-76B900?style=flat&labelColor=050607)](#3-verification--benchmarks)
 [![License](https://img.shields.io/badge/license-MIT-4C7614?style=flat&labelColor=050607)](LICENSE)
 
-A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`more-itertools/more-itertools`](https://github.com/more-itertools/more-itertools/tree/ceafee8ce96f4bc1eb74c528bc247c91d648a0bb) at commit `ceafee8c` — **59.2% fewer rewritten tokens** (`75,445 → 30,815`, `−60.6%` code lines), keeping all **6 / 6 capabilities** and passing all **10 / 10 frozen behavior checks** (`857` test cases) and **3 / 3 installation checks**.
+A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`more-itertools/more-itertools`](https://github.com/more-itertools/more-itertools/tree/ceafee8ce96f4bc1eb74c528bc247c91d648a0bb) at commit `ceafee8c` — **59.2% fewer rewritten tokens** (`75,445 → 30,815`, `−60.6%` code lines), keeping all **6 / 6 capabilities** and passing all **10 / 10 frozen behavior checks** (`857` test cases) and **3 / 3 installation checks**.
 
-> The original upstream README is preserved in [`README.rst`](README.rst). To inspect the exact rewrite diff against the upstream snapshot, run `git diff HEAD~1 HEAD`.
+> The original upstream README is preserved in [`README.rst`](README.rst). To inspect the exact rewrite diff against the upstream snapshot, run `git diff ba87ad9a 56b3b70c` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
 ---
 
@@ -27,6 +27,7 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`m
 | **Installation Checks** | **3 / 3 passed** (build, install, import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
+| **Run Cost & Wall Time** | `$57.24` · `1h 26min` |
 | **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=all`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
 
 ---
@@ -53,6 +54,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **10 / 10 pass** | `857` test cases including upstream unit tests, `mypy.stubtest`, and `5` designed contract/scenario files (`23` scenario cases) under `tests/nanolize_contracts/` |
 | **Installation checks** | **3 / 3 pass** | Package builds, installs, and imports cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Run cost & wall time** | `$57.24` · `1h 26min` | End-to-end *nanolize* rewrite run (queueing not counted) |
 
 ---
 
@@ -116,15 +118,15 @@ python -m unittest discover -s tests
 - **Rewritten core & stubs**: `more.py`, `recipes.py`, and their `.pyi` typing stubs rewritten cleanly (`8,535 → 3,363` lines, `−60.6%`; `75,445 → 30,815` tokens, `−59.2%`), verified by both runtime tests and `mypy.stubtest`.
 - **Non-functional repo files trimmed**: `.github/`, `.gitattributes`, `.readthedocs.yaml`, `MANIFEST.in`, `Makefile`, `requirements/`, `setup.cfg`, and `tox.ini` were removed during nanolization.
 - **Preserved documentation**: Upstream [`README.rst`](README.rst) is kept at the repository root (also required by `pyproject.toml`) with a top notice linking here, and [`LICENSE`](LICENSE) is preserved verbatim.
-- **Inspecting exact changes**: Commit 1 (`HEAD~1`) is the unmodified upstream snapshot at `ceafee8c`; Commit 2 (`HEAD`) applies the nanolized rewrite and documentation.
+- **Inspecting exact changes**: Commit 1 (`ba87ad9a`) is the unmodified upstream snapshot at `ceafee8c`; Commit 2 (`56b3b70c`) applies the nanolized rewrite and documentation. Later commits change this document only.
 
 ---
 
 ## 7. About *nanolize*, License & Citation
 
-[*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
+[*nanolize*](https://nvlabs.github.io/nanolize/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
 
-- **Project Page**: [nanolize.github.io/nanolize-project-page/](https://nanolize.github.io/nanolize-project-page/)
+- **Project Page**: [nvlabs.github.io/nanolize/](https://nvlabs.github.io/nanolize/)
 - **Documentation**: [ggeeyyi.github.io/nanolize-docs/](https://ggeeyyi.github.io/nanolize-docs/)
 - **Organization**: [github.com/nanolize](https://github.com/nanolize)
 
