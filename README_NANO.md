@@ -27,8 +27,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`more-itertools/m
 | **Installation Checks** | **3 / 3 passed** (build, install, import) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
-| **Run Cost & Wall Time** | `$57.24` · `1h 26min` |
-| **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=all`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
+| **Rewrite cost and wall time** | `$57.24` · `1h 26min` (excludes queue time) |
 
 ---
 
@@ -54,7 +53,6 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **10 / 10 pass** | `857` test cases including upstream unit tests, `mypy.stubtest`, and `5` designed contract/scenario files (`23` scenario cases) under `tests/nanolize_contracts/` |
 | **Installation checks** | **3 / 3 pass** | Package builds, installs, and imports cleanly |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
-| **Run cost & wall time** | `$57.24` · `1h 26min` | End-to-end *nanolize* rewrite run (queueing not counted) |
 
 ---
 
