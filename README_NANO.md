@@ -25,7 +25,7 @@ A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`more-itertools/m
 | **Kept Verbatim** | `4` carried files (`LICENSE`, `README.rst`, `more_itertools/py.typed`, `pyproject.toml`), plus `more_itertools/__init__.py{,i}` unchanged |
 | **Behavior Checks** | **10 / 10 passed** (`857` test cases; `4` designed test files + `1` scenario file = `5` files under `tests/nanolize_contracts/`, plus `mypy` stubtest) |
 | **Installation Checks** | **3 / 3 passed** (build, install, import) |
-| **Performance Criteria** | Not measured (`performance=off`) |
+| **Performance Criteria** | Not measured |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
 | **Rewrite cost and wall time** | `$57.24` · `1h 26min` (excludes queue time) |
 
@@ -52,7 +52,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 |---|---|---|
 | **Frozen behavior checks** | **10 / 10 pass** | `857` test cases including upstream unit tests, `mypy.stubtest`, and `5` designed contract/scenario files (`23` scenario cases) under `tests/nanolize_contracts/` |
 | **Installation checks** | **3 / 3 pass** | Package builds, installs, and imports cleanly |
-| **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Performance criteria** | Not measured | The rewrite checks did not measure speed. |
 
 ---
 
@@ -62,7 +62,7 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 
 - **Run status**: `succeeded` (`0` recorded gaps; all `6 / 6` capabilities verified).
 - **Docstrings & doctests**: Upstream's `164` docstring doctests were not collected by pytest during the run, and function docstrings were omitted in the rewritten implementation modules (`more.py`, `recipes.py`).
-- **No performance checks**: Run executed with `performance=off`.
+- **Performance** — The verification suite did not measure performance.
 - **Advisory size target**: Met (`40.84%` retained vs 50% target).
 
 ---
